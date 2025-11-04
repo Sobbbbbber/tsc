@@ -1,0 +1,8 @@
+elif in_args.newyork:
+        count = 3600
+        road_net = "28_7"
+        # traffic_file_list = ["anon_28_7_newyork_real_double.json", "anon_28_7_newyork_real_triple.json"]   # 1种traffic dataset
+        traffic_file_list = ["anon_28_7_newyork_real_double.json"]   # 1种traffic dataset
+        # traffic_file_list = ["anon_28_7_newyork_real_double_light.json"]   # 1种traffic dataset
+        num_rounds = 120
+        template = "newyork_28_7"
